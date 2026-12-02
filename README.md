@@ -259,13 +259,21 @@ Connect the repository to Vercel or Netlify. Astro should be detected automatica
 - Added PLEX as a sponsor of FTC Team 26587 Triple Six.
 - Sponsor support listed as Product Discounts.
 - Added the supplied PLEX logo to the Sponsors page.
-- Added PLEX to the shared sponsor strip across the site.\n\n## v59 updates
-- Redesigned the Contact page to better match the reference layout.
-- Added fields for name, company/school, email, topic, and message.
-- Updated the contact email to triplesixftc@gmail.com.
-- Added a visible alternate email link below the submit button.\n
+- Added PLEX to the shared sponsor strip across the site.
 
-## v60 updates
-- Added back the email, Instagram and YouTube contact links to the Contact page.
-- Added FRC Tees as a Merchandise Sponsor.
-- Added the uploaded FRC Tees logo to the Sponsors page and shared sponsor strip.
+## v65 updates
+- Rebuilt the latest sponsor/contact additions on top of v58 so none were lost.
+- Added FRC Tees, Sawston Village College, Unity Campus, Cromwell Place and Ferra Components.
+- Added Accu as a sponsor using the uploaded logo.
+- Accu logo links directly to https://www.accu.co.uk/ in both the sponsor strip and Sponsors page.
+- Restored the contact form plus Email / Instagram / YouTube links.
+- Cleaned new sponsor logos for transparent backgrounds.
+
+## v66 updates
+- Added Robolist as a Parts Sponsor.
+- Added the uploaded Robolist logo to the Sponsors page and shared sponsor strip.
+
+## v67 updates
+- Robolist logo now links directly to https://robolist.shop/ in the shared sponsor strip.
+- Added Robolist website linking on the Sponsors page.
+- Added the wording “A robotics team supported by Sawston Village College” to the site.

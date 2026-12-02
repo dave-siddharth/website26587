@@ -1,0 +1,143 @@
+---
+const { compact = false } = Astro.props;
+---
+
+<section class:list={['sponsor-strip', { compact }]} aria-label="Team sponsors">
+  <div class="shell sponsor-strip-inner">
+    <p>Supported by</p>
+
+    <div class="sponsor-strip-logos">
+      <a class="strip-logo arm" href="/sponsors" aria-label="Arm">
+        <img src="/images/sponsors/arm-logo.png" alt="Arm" />
+      </a>
+      <a class="strip-logo zeiss" href="/sponsors" aria-label="ZEISS">
+        <img src="/images/sponsors/zeiss-logo.png" alt="ZEISS" />
+      </a>
+      <a class="strip-logo skyscanner" href="/sponsors" aria-label="Skyscanner">
+        <img src="/images/sponsors/skyscanner-logo.png" alt="Skyscanner" />
+      </a>
+      <a class="strip-logo pcbway" href="/sponsors" aria-label="PCBWay">
+        <img src="/images/sponsors/pcbway-logo.png" alt="PCBWay" />
+      </a>
+      <a class="strip-logo plex" href="/sponsors" aria-label="PLEX">
+        <img src="/images/sponsors/plex-logo.png" alt="PLEX" />
+      </a>
+      <a class="strip-logo frctees" href="/sponsors" aria-label="FRC Tees">
+        <img src="/images/sponsors/frctees-logo.png" alt="FRC Tees" />
+      </a>
+      <a class="strip-logo dave" href="/sponsors" aria-label="Dave Academy">
+        <img src="/images/sponsors/dave-academy-original-clean.png" alt="Dave Academy" />
+      </a>
+      <a class="strip-logo steam" href="/sponsors" aria-label="Cambridge STEAM Lab">
+        <img src="/images/sponsors/cambridge-steam-lab-white.png" alt="Cambridge STEAM Lab" />
+      </a>
+      <a class="strip-logo canva" href="/sponsors" aria-label="Canva">
+        <img src="/images/sponsors/canva-logo.png" alt="Canva" />
+      </a>
+      <a class="strip-logo sawston" href="/sponsors" aria-label="Sawston Village College">
+        <img src="/images/sponsors/sawston-vc-logo.png" alt="Sawston Village College" />
+      </a>
+      <a class="strip-logo unity" href="/sponsors" aria-label="Unity Campus">
+        <img src="/images/sponsors/unity-campus-logo.png" alt="Unity Campus" />
+      </a>
+      <a class="strip-logo cromwell" href="/sponsors" aria-label="Cromwell Place">
+        <img src="/images/sponsors/cromwell-place-logo.png" alt="Cromwell Place" />
+      </a>
+      <a class="strip-logo ferra" href="/sponsors" aria-label="Ferra Components">
+        <img src="/images/sponsors/ferra-components-logo.png" alt="Ferra Components" />
+      </a>
+      <a class="strip-logo accu" href="https://www.accu.co.uk/" target="_blank" rel="noreferrer" aria-label="Accu — visit accu.co.uk">
+        <img src="/images/sponsors/accu-logo.png" alt="Accu" />
+      </a>
+      <a class="strip-logo robolist" href="https://robolist.shop/" target="_blank" rel="noreferrer" aria-label="Robolist">
+        <img src="/images/sponsors/robolist-logo.png" alt="Robolist" />
+      </a>
+    </div>
+
+    <a class="strip-link" href="/sponsors">Our sponsors <span>→</span></a>
+  </div>
+</section>
+
+<style>
+.sponsor-strip {
+  position: relative;
+  color: var(--text);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  background: var(--surface-0);
+}
+.sponsor-strip::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: var(--accent-gradient);
+  opacity: .48;
+}
+.sponsor-strip-inner {
+  min-height: 104px;
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  gap: 20px;
+  align-items: center;
+}
+.sponsor-strip.compact .sponsor-strip-inner { min-height: 108px; }
+.sponsor-strip-inner > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .68rem;
+  font-weight: 720;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.sponsor-strip-logos {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.sponsor-strip-logos::-webkit-scrollbar { display:none; }
+.strip-logo {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-height:54px;
+  padding:0;
+  transition:transform .18s ease, filter .18s ease;
+}
+.strip-logo:hover { transform:translateY(-2px); filter:drop-shadow(0 0 12px rgba(17,207,224,.14)); }
+.strip-logo img { display:block; width:auto; height:auto; object-fit:contain; }
+.strip-logo.arm img { max-width:78px; max-height:38px; }
+.strip-logo.zeiss img { max-width:56px; max-height:44px; }
+.strip-logo.skyscanner img { max-width:124px; max-height:36px; }
+.strip-logo.pcbway img { max-width:106px; max-height:39px; }
+.strip-logo.plex img { max-width:96px; max-height:42px; }
+.strip-logo.frctees img { max-width:122px; max-height:40px; }
+.strip-logo.dave img { max-width:88px; max-height:52px; }
+.strip-logo.steam img { max-width:142px; max-height:40px; }
+.strip-logo.canva img { max-width:104px; max-height:37px; }
+.strip-logo.sawston img { max-width:108px; max-height:52px; }
+.strip-logo.unity img { max-width:116px; max-height:52px; }
+.strip-logo.cromwell img { max-width:170px; max-height:46px; }
+.strip-logo.ferra img { max-width:156px; max-height:52px; }
+.strip-logo.accu img { max-width:128px; max-height:52px; }
+.strip-link { color:var(--muted); font-size:.76rem; white-space:nowrap; }
+.strip-link span { background:var(--accent-gradient); -webkit-background-clip:text; background-clip:text; color:transparent; }
+:global(html[data-theme="light"]) .strip-logo.steam img { filter:brightness(.16); }
+@media (max-width:1040px) {
+  .sponsor-strip-inner { grid-template-columns:1fr; gap:10px; padding-top:22px; padding-bottom:22px; }
+  .sponsor-strip-logos { gap:12px 14px; }
+  .strip-link { width:fit-content; }
+}
+</style>
+
+
+.strip-logo.robolist img {
+  width: auto;
+  max-width: 138px;
+  max-height: 52px;
+}
